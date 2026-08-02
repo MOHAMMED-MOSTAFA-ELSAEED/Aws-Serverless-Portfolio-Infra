@@ -1,26 +1,11 @@
-# Dependencies
 node_modules/
-.pnpm-store/
-
-# Production Build Outputs
 dist/
-build/
-
-# Vite & Local Env Files
 .vite/
-*.local
 .env
 .env.local
-
-# Terraform & AWS Secret Files 
 .terraform/
 *.tfstate
 *.tfstate.backup
 .terraform.lock.hcl
 *.pem
-
-# Editor & OS Temp Files
 .DS_Store
-.vscode/*
-!.vscode/extensions.json
-.idea/
