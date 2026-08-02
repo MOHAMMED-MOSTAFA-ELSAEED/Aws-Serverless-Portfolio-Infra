@@ -13,8 +13,9 @@ export const ArchitectureGraph: React.FC = () => {
         if (API_BASE_URL) {
           const res = await fetch(`${API_BASE_URL}/telemetry`);
           const data = await res.json();
-          if (data.monthly_cost) {
-            setCost(data.monthly_cost);
+          // 👇 التعديل هنا: خليناها monthly_opex المطابقة للباك إند
+          if (data.monthly_opex) {
+            setCost(data.monthly_opex);
           }
         } else {
           // Simulation delay for local dev
