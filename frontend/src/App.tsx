@@ -5,6 +5,9 @@ import { ContactForm } from './components/ContactForm';
 import { FinOpsCalculator } from './components/FinOpsCalculator';
 import { IacSecurityGuard } from './components/IacSecurityGuard';
 import { SecOpsBadges } from './components/SecOpsBadges';
+import { ChaosSimulator } from './components/ChaosSimulator';
+import { VpcSubnetCalculator } from './components/VpcSubnetCalculator';
+import { TechArticles } from './components/TechArticles';
 import { 
   Cloud, 
   ShieldCheck, 
@@ -185,23 +188,32 @@ export function App() {
         <Terminal />
       </section>
 
-      {/* Interactive Cloud & DevSecOps Tools Section (هنا تم إضافة المكونات) */}
+      {/* Interactive Cloud & DevSecOps Tools Section */}
       <section id="tools" className="py-8 sm:py-12 max-w-6xl mx-auto px-4">
         <div className="mb-6">
           <h2 className="text-xl sm:text-2xl font-bold flex items-center gap-2">
-            <Wrench className="text-aws-orange w-5 h-5 sm:w-6 sm:h-6" /> Live Interactive Cloud Tools
+            <Wrench className="text-aws-orange w-5 h-5 sm:w-6 sm:h-6" /> Live Interactive Cloud Tools & Architecture Deep-Dives
           </h2>
-          <p className="text-xs text-gray-400">Explore real-time FinOps cost calculation & DevSecOps IaC scanning tools.</p>
+          <p className="text-xs text-gray-400">Explore real-time FinOps, IaC Scanning, Chaos Engineering, Subnetting, and Deep-Dive write-ups.</p>
         </div>
 
-        {/* 1. Live CI/CD & DevSecOps Badges */}
+        {/* Badges & Pipeline */}
         <SecOpsBadges />
 
-        {/* 2. FinOps Interactive Calculator */}
+        {/* FinOps Estimator */}
         <FinOpsCalculator />
 
-        {/* 3. Live IaC Security Checker */}
+        {/* Live IaC Scanner */}
         <IacSecurityGuard />
+
+        {/* Chaos Engineering Simulator */}
+        <ChaosSimulator />
+
+        {/* Subnetting & HCL Generator */}
+        <VpcSubnetCalculator />
+
+        {/* Articles & Writeups */}
+        <TechArticles />
       </section>
 
       {/* Architecture Graph */}
