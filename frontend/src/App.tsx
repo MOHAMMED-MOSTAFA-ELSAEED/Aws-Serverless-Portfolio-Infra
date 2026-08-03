@@ -2,6 +2,9 @@ import { useState, useEffect } from 'react';
 import { Terminal } from './components/Terminal';
 import { ArchitectureGraph } from './components/ArchitectureGraph';
 import { ContactForm } from './components/ContactForm';
+import { FinOpsCalculator } from './components/FinOpsCalculator';
+import { IacSecurityGuard } from './components/IacSecurityGuard';
+import { SecOpsBadges } from './components/SecOpsBadges';
 import { 
   Cloud, 
   ShieldCheck, 
@@ -14,7 +17,8 @@ import {
   Mail,
   Boxes,
   Menu,
-  X
+  X,
+  Wrench
 } from 'lucide-react';
 
 export function App() {
@@ -73,6 +77,7 @@ export function App() {
           <div className="space-x-6 hidden md:flex text-xs font-mono font-medium text-gray-400">
             <a href="#about" className="hover:text-aws-orange transition">/About</a>
             <a href="#terminal" className="hover:text-aws-orange transition">/CLI_Shell</a>
+            <a href="#tools" className="hover:text-aws-orange transition">/Cloud_Tools</a>
             <a href="#projects" className="hover:text-aws-orange transition">/Projects</a>
             <a href="#architecture" className="hover:text-aws-orange transition">/Architecture</a>
             <a href="#contact" className="hover:text-aws-orange transition">/Contact</a>
@@ -91,41 +96,12 @@ export function App() {
         {/* Mobile Dropdown Menu Drawer */}
         {isMobileMenuOpen && (
           <div className="md:hidden bg-gray-950/95 border-b border-gray-800 px-4 pt-2 pb-4 space-y-3 font-mono text-xs text-gray-300">
-            <a 
-              href="#about" 
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="block hover:text-aws-orange py-1"
-            >
-              /About
-            </a>
-            <a 
-              href="#terminal" 
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="block hover:text-aws-orange py-1"
-            >
-              /CLI_Shell
-            </a>
-            <a 
-              href="#projects" 
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="block hover:text-aws-orange py-1"
-            >
-              /Projects
-            </a>
-            <a 
-              href="#architecture" 
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="block hover:text-aws-orange py-1"
-            >
-              /Architecture
-            </a>
-            <a 
-              href="#contact" 
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="block hover:text-aws-orange py-1"
-            >
-              /Contact
-            </a>
+            <a href="#about" onClick={() => setIsMobileMenuOpen(false)} className="block hover:text-aws-orange py-1">/About</a>
+            <a href="#terminal" onClick={() => setIsMobileMenuOpen(false)} className="block hover:text-aws-orange py-1">/CLI_Shell</a>
+            <a href="#tools" onClick={() => setIsMobileMenuOpen(false)} className="block hover:text-aws-orange py-1">/Cloud_Tools</a>
+            <a href="#projects" onClick={() => setIsMobileMenuOpen(false)} className="block hover:text-aws-orange py-1">/Projects</a>
+            <a href="#architecture" onClick={() => setIsMobileMenuOpen(false)} className="block hover:text-aws-orange py-1">/Architecture</a>
+            <a href="#contact" onClick={() => setIsMobileMenuOpen(false)} className="block hover:text-aws-orange py-1">/Contact</a>
           </div>
         )}
       </nav>
@@ -207,6 +183,25 @@ export function App() {
           <p className="text-xs text-gray-400">Query background, AWS state, and skill matrix in real-time.</p>
         </div>
         <Terminal />
+      </section>
+
+      {/* Interactive Cloud & DevSecOps Tools Section (هنا تم إضافة المكونات) */}
+      <section id="tools" className="py-8 sm:py-12 max-w-6xl mx-auto px-4">
+        <div className="mb-6">
+          <h2 className="text-xl sm:text-2xl font-bold flex items-center gap-2">
+            <Wrench className="text-aws-orange w-5 h-5 sm:w-6 sm:h-6" /> Live Interactive Cloud Tools
+          </h2>
+          <p className="text-xs text-gray-400">Explore real-time FinOps cost calculation & DevSecOps IaC scanning tools.</p>
+        </div>
+
+        {/* 1. Live CI/CD & DevSecOps Badges */}
+        <SecOpsBadges />
+
+        {/* 2. FinOps Interactive Calculator */}
+        <FinOpsCalculator />
+
+        {/* 3. Live IaC Security Checker */}
+        <IacSecurityGuard />
       </section>
 
       {/* Architecture Graph */}
