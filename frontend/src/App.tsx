@@ -8,6 +8,10 @@ import { SecOpsBadges } from './components/SecOpsBadges';
 import { ChaosSimulator } from './components/ChaosSimulator';
 import { VpcSubnetCalculator } from './components/VpcSubnetCalculator';
 import { TechArticles } from './components/TechArticles';
+import { CertificationsMatrix } from './components/CertificationsMatrix';
+import { GitOpsSimulator } from './components/GitOpsSimulator';
+import { TerraformHub } from './components/TerraformHub';
+import { CareerTimeline } from './components/CareerTimeline';
 import { 
   Cloud, 
   ShieldCheck, 
@@ -110,7 +114,7 @@ export function App() {
       </nav>
 
       {/* About Section */}
-      <section id="about" className="pt-28 sm:pt-32 pb-12 sm:pb-16 max-w-6xl mx-auto px-4">
+      <section id="about" className="pt-28 sm:pt-32 pb-8 max-w-6xl mx-auto px-4">
         <div className="flex flex-col md:flex-row items-start justify-between gap-8 md:gap-12">
           <div className="space-y-4 sm:space-y-5 max-w-2xl w-full">
             <div className="inline-flex items-center gap-2 bg-aws-orange/10 text-aws-orange px-3 py-1 rounded-full text-xs font-mono font-semibold border border-aws-orange/20">
@@ -175,6 +179,10 @@ export function App() {
             </div>
           </div>
         </div>
+
+        {/* Certifications Matrix & Journey Timeline */}
+        <CertificationsMatrix />
+        <CareerTimeline />
       </section>
 
       {/* Interactive Cloud Shell */}
@@ -194,25 +202,31 @@ export function App() {
           <h2 className="text-xl sm:text-2xl font-bold flex items-center gap-2">
             <Wrench className="text-aws-orange w-5 h-5 sm:w-6 sm:h-6" /> Live Interactive Cloud Tools & Architecture Deep-Dives
           </h2>
-          <p className="text-xs text-gray-400">Explore real-time FinOps, IaC Scanning, Chaos Engineering, Subnetting, and Deep-Dive write-ups.</p>
+          <p className="text-xs text-gray-400">Explore real-time FinOps, IaC Scanning, GitOps, Code Snippets & Chaos Engineering.</p>
         </div>
 
-        {/* Badges & Pipeline */}
+        {/* 1. SecOps & Pipeline Badges */}
         <SecOpsBadges />
 
-        {/* FinOps Estimator */}
+        {/* 2. FinOps Interactive Calculator */}
         <FinOpsCalculator />
 
-        {/* Live IaC Scanner */}
+        {/* 3. Live IaC Security Scanner */}
         <IacSecurityGuard />
 
-        {/* Chaos Engineering Simulator */}
+        {/* 4. Chaos Engineering Simulator */}
         <ChaosSimulator />
 
-        {/* Subnetting & HCL Generator */}
+        {/* 5. Subnetting & HCL Generator */}
         <VpcSubnetCalculator />
 
-        {/* Articles & Writeups */}
+        {/* 6. Kubernetes & ArgoCD Simulator */}
+        <GitOpsSimulator />
+
+        {/* 7. Enterprise Terraform HCL Hub */}
+        <TerraformHub />
+
+        {/* 8. Architecture Deep-Dives */}
         <TechArticles />
       </section>
 
