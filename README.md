@@ -327,13 +327,10 @@ aws cloudfront create-invalidation --distribution-id E2NDKZV32H0NV4 --paths "/*"
 **Mohammed Mostafa**  
 *Computer Engineering Student at Ain Shams University | DevSecOps & Cloud Engineer*
 
-* **Validated Credentials:** 
-  * AWS Certified Cloud Practitioner
-  * RHCSA (Red Hat Certified System Administrator)
-  * CCNA (Cisco Certified Network Associate)
+
 * **Email:** [mohammed.mostafa.elsaeed@gmail.com](mailto:mohammed.mostafa.elsaeed@gmail.com)
 * **GitHub Repository:** [@MOHAMMED-MOSTAFA-ELSAEED](https://github.com/MOHAMMED-MOSTAFA-ELSAEED)
-* **LinkedIn Profile:** [Mohammed Mostafa](https://www.linkedin.com/in/mohammed-mostafa-elsaeed/)
+* **LinkedIn Profile:** [Mohammed Mostafa Elsaeed](https://www.linkedin.com/in/mohammed-mostafa-elsaeed/)
 * **Live Enterprise Platform:** [d4bpk86wgsy53.cloudfront.net](https://d4bpk86wgsy53.cloudfront.net)
 
 ---
